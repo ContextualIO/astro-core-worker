@@ -2,6 +2,10 @@
 
 **Before merging a template-sync PR, read the entry it adds here and follow any listed instructions.**
 
+## 2026-11-30 — Sign-in fix for returning visitors
+
+Updates `@contextual-io/cds-core` to 0.1.4, which fixes a potential redirect loop on sign-in.
+
 ## 2026-11-17 — Build and deploy Sites as Contextual Workers
 
 This update enables deployment of Contextual Sites on the new Contextual Worker runtime. The existing `site-http` agents are now considered a legacy deployment mechanism, but those deployments will continue to function seamlessly until this transition period is complete. _This template update is safe and will not break your existing deployments._
