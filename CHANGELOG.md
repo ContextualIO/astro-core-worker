@@ -1,5 +1,11 @@
 # @contextualio/astro-core
 
+## 0.3.2
+
+### Patch Changes
+
+- 2675066: docs(template): update template changelog
+
 ## 0.3.1
 
 ### Patch Changes
