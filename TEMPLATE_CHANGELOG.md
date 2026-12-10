@@ -2,6 +2,10 @@
 
 **Before merging a template-sync PR, read the entry it adds here and follow any listed instructions.**
 
+## 2026-12-10 — Sign-in redirect fix
+
+Fixes the sign-in page sending an already signed-in visitor to another website when its `redirect` parameter was crafted to, such as `/sign-in?redirect=.//example.com`. Such a redirect now goes to the site's home page. If your site lists `src/middleware.ts` in `.templatesyncignore` or has changed it, apply the change by hand: in the `/sign-in` branch, also redirect to `/` when `target.pathname` starts with `//`.
+
 ## 2026-11-30 — Sign-in fix for returning visitors
 
 Updates `@contextual-io/cds-core` to 0.1.4, which fixes a potential redirect loop on sign-in.
