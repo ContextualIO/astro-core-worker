@@ -1,5 +1,13 @@
 # @contextualio/astro-core
 
+## 0.3.3
+
+### Patch Changes
+
+- c642a5b: fix(sign-in): keep a signed-in visitor's redirect on the site
+
+  A `redirect` such as `.//example.com` normalized to the path `//example.com`, which a browser follows to another host. Such a redirect now goes to `/`.
+
 ## 0.3.2
 
 ### Patch Changes
