@@ -33,7 +33,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
   if (isPublicPath(path)) {
     if (authorized && path === "/sign-in") {
       const target = new URL(`${context.url.origin}/${stripPrecedingSlashes(context.url.searchParams.get("redirect") ?? "")}`)
-      if (stripTrailingSlash(target.pathname) === "/sign-in") {
+      if (stripTrailingSlash(target.pathname) === "/sign-in" || target.pathname.startsWith("//")) {
         return context.redirect("/")
       } else {
         return context.redirect(target.pathname + target.search)
