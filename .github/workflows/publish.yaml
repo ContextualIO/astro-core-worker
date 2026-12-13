@@ -127,7 +127,7 @@ jobs:
 
   deploy:
     needs: build
-    if: ${{ needs.build.result == 'success' && needs.build.outputs.release != '' && needs.build.outputs.workers == 'true' && vars.CONTEXTUAL_DEPLOY_ON_RELEASE == 'true' }}
+    if: ${{ !cancelled() && needs.build.result == 'success' && needs.build.outputs.release != '' && needs.build.outputs.workers == 'true' && vars.CONTEXTUAL_DEPLOY_ON_RELEASE == 'true' }}
     runs-on: ubuntu-latest
     concurrency:
       group: contextual-deploy
